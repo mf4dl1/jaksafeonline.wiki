@@ -23,13 +23,13 @@ Lintas Sektor
 Perbankan
 
 ### Definisi
-Setip badan usaha dengan status kepemilikan tertentu yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya ke masyarakat dalam bentuk kredit atau bentuk lainnya.
+Setiap badan usaha dengan status kepemilikan tertentu yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya ke masyarakat dalam bentuk kredit atau bentuk lainnya.
 
 ### Deskripsi Data
-|Sumber|Tipe|Deskripsi|
----
-|P4T|Unit|Kantor Pusat / Cabang|
-|OJK|Agregat per Kota|ATM|
-|OJK|Agregat per Kota|Kantor Pusat / Cabang|
+| Sumber | Tipe | Deskripsi |
+|---|---|---|
+| P4T |Unit | Kantor Pusat / Cabang |
+| OJK |Agregat per Kota | ATM |
+| OJK |Agregat per Kota | Kantor Pusat / Cabang | 
 
 
